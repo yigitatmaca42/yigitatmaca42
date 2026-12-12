@@ -1,0 +1,14 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="256" height="256" viewBox="0 0 256 256" fill="none">
+  <rect width="256" height="256" rx="60" fill="#242938"/>
+  <g transform="translate(128 132) scale(1.15) translate(-128 -132)">
+  <!-- database cylinder -->
+  <path fill="#A4373A" d="M58 78V178C58 194 89.3 206 128 206C166.7 206 198 194 198 178V78Z"/>
+  <path stroke="#7E2629" stroke-width="5" fill="none" d="M60 113C60 128 89.3 140 128 140C166.7 140 196 128 196 113"/>
+  <path stroke="#7E2629" stroke-width="5" fill="none" d="M60 147C60 162 89.3 174 128 174C166.7 174 196 162 196 147"/>
+  <ellipse cx="128" cy="78" rx="70" ry="28" fill="#D9534F"/>
+  <ellipse cx="128" cy="78" rx="52" ry="17" fill="#E57373" opacity="0.55"/>
+  <!-- letter A badge -->
+  <rect x="34" y="118" width="88" height="88" rx="16" fill="#C2403C" stroke="#242938" stroke-width="6"/>
+  <path fill="#FFFFFF" fill-rule="evenodd" d="M70 134H86L106 190H91L87 178H69L65 190H50ZM72 166H84L78 147Z"/>
+  </g>
+</svg>
