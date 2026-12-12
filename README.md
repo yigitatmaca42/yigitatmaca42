@@ -43,6 +43,20 @@ Merhaba! Ben **Yiğit Atmaca**, Pendik İTO Ticaret Mesleki ve Teknik Anadolu Li
   </tr>
 </table>
 
+## 🏆 Başarılarım
+
+| Yarışma | Sonuç |
+|---|---|
+| 🔍 **Hack The Box — Holmes CTF 2026** | 🇹🇷 Türk takımları arasında **1.** · Dünya **22.** / 5.636 takım (ilk %0,4) · 111/111 flag |
+| 👑 **HTB Cyber Apocalypse 2026** | **95.** / 6.744 takım (ilk %1,4) · 136/136 flag ile full clear |
+| 👻 **TryHackMe — It's Downtime!** | **33.** / 1.600+ takım · Solo, tam puan (1950/1950) |
+| 🏅 **AltaySec PRATIK** | Tüm zamanların **1.**'si · 205/205 soru · 76 First Blood |
+| 🥈 **KTU BEiNG-WISE CTF 2025** | **2.** |
+| 🥉 **SKYDAYS 2026 (YTÜ)** | **3.** |
+| 🌍 **NNS CTF 2026** | **21.** / 887 takım (ilk %2,4) |
+
+➡️ Tüm sonuçlar ve kanıtları: [yigitatmaca42.github.io/achievements](https://yigitatmaca42.github.io/achievements.html)
+
 ### 🏴 CTF Çalışmalarım
 
 * 🔎 [**Kayıp Frekans**](https://github.com/yigitatmaca42/Kayip-Frekans) → AltaySec OSINT Challenge (Sezon III) çözüm yazılarım
