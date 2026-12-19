@@ -1,0 +1,54 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="495" height="195" viewBox="0 0 495 195" role="img" aria-label="Son 30 Günlük Aktivitem">
+<style>
+  .t { font: 600 18px 'Segoe UI', Ubuntu, 'Helvetica Neue', Sans-Serif; fill: #f7c948; }
+  .l { font: 400 14px 'Segoe UI', Ubuntu, 'Helvetica Neue', Sans-Serif; fill: #c9d1d9; }
+  .v { font: 700 14px 'Segoe UI', Ubuntu, 'Helvetica Neue', Sans-Serif; fill: #c9d1d9; }
+  .m { font: 400 12px 'Segoe UI', Ubuntu, 'Helvetica Neue', Sans-Serif; fill: #8b949e; }
+  .big { font: 700 28px 'Segoe UI', Ubuntu, 'Helvetica Neue', Sans-Serif; fill: #c9d1d9; }
+  .bigA { font: 700 28px 'Segoe UI', Ubuntu, 'Helvetica Neue', Sans-Serif; fill: #f7c948; }
+</style>
+<rect x="0.5" y="0.5" rx="6" width="494" height="194" fill="#0d1117" stroke="#30363d"/>
+<text x="25" y="35" class="t">Son 30 Günlük Aktivitem</text>
+<defs><linearGradient id="g" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#f7c948" stop-opacity="0.35"/><stop offset="1" stop-color="#f7c948" stop-opacity="0"/></linearGradient></defs>
+<line x1="45" y1="160.0" x2="475" y2="160.0" stroke="#30363d" stroke-dasharray="3 4"/>
+<text x="37" y="164.0" text-anchor="end" class="m">0</text>
+<line x1="45" y1="110.0" x2="475" y2="110.0" stroke="#30363d" stroke-dasharray="3 4"/>
+<text x="37" y="114.0" text-anchor="end" class="m">2</text>
+<line x1="45" y1="60.0" x2="475" y2="60.0" stroke="#30363d" stroke-dasharray="3 4"/>
+<text x="37" y="64.0" text-anchor="end" class="m">4</text>
+<polygon points="45,160 45.0,160.0 59.8,160.0 74.7,160.0 89.5,160.0 104.3,160.0 119.1,160.0 134.0,160.0 148.8,160.0 163.6,160.0 178.4,160.0 193.3,160.0 208.1,160.0 222.9,160.0 237.8,160.0 252.6,160.0 267.4,160.0 282.2,160.0 297.1,160.0 311.9,160.0 326.7,160.0 341.6,160.0 356.4,160.0 371.2,60.0 386.0,135.0 400.9,160.0 415.7,160.0 430.5,160.0 445.3,160.0 460.2,160.0 475.0,160.0 475,160" fill="url(#g)"/>
+<polyline points="45.0,160.0 59.8,160.0 74.7,160.0 89.5,160.0 104.3,160.0 119.1,160.0 134.0,160.0 148.8,160.0 163.6,160.0 178.4,160.0 193.3,160.0 208.1,160.0 222.9,160.0 237.8,160.0 252.6,160.0 267.4,160.0 282.2,160.0 297.1,160.0 311.9,160.0 326.7,160.0 341.6,160.0 356.4,160.0 371.2,60.0 386.0,135.0 400.9,160.0 415.7,160.0 430.5,160.0 445.3,160.0 460.2,160.0 475.0,160.0" fill="none" stroke="#f7c948" stroke-width="2.2" stroke-linejoin="round"/>
+<circle cx="45.0" cy="160.0" r="2.4" fill="#f7c948"/>
+<circle cx="59.8" cy="160.0" r="2.4" fill="#f7c948"/>
+<circle cx="74.7" cy="160.0" r="2.4" fill="#f7c948"/>
+<circle cx="89.5" cy="160.0" r="2.4" fill="#f7c948"/>
+<circle cx="104.3" cy="160.0" r="2.4" fill="#f7c948"/>
+<circle cx="119.1" cy="160.0" r="2.4" fill="#f7c948"/>
+<circle cx="134.0" cy="160.0" r="2.4" fill="#f7c948"/>
+<circle cx="148.8" cy="160.0" r="2.4" fill="#f7c948"/>
+<circle cx="163.6" cy="160.0" r="2.4" fill="#f7c948"/>
+<circle cx="178.4" cy="160.0" r="2.4" fill="#f7c948"/>
+<circle cx="193.3" cy="160.0" r="2.4" fill="#f7c948"/>
+<circle cx="208.1" cy="160.0" r="2.4" fill="#f7c948"/>
+<circle cx="222.9" cy="160.0" r="2.4" fill="#f7c948"/>
+<circle cx="237.8" cy="160.0" r="2.4" fill="#f7c948"/>
+<circle cx="252.6" cy="160.0" r="2.4" fill="#f7c948"/>
+<circle cx="267.4" cy="160.0" r="2.4" fill="#f7c948"/>
+<circle cx="282.2" cy="160.0" r="2.4" fill="#f7c948"/>
+<circle cx="297.1" cy="160.0" r="2.4" fill="#f7c948"/>
+<circle cx="311.9" cy="160.0" r="2.4" fill="#f7c948"/>
+<circle cx="326.7" cy="160.0" r="2.4" fill="#f7c948"/>
+<circle cx="341.6" cy="160.0" r="2.4" fill="#f7c948"/>
+<circle cx="356.4" cy="160.0" r="2.4" fill="#f7c948"/>
+<circle cx="371.2" cy="60.0" r="2.4" fill="#f7c948"/>
+<circle cx="386.0" cy="135.0" r="2.4" fill="#f7c948"/>
+<circle cx="400.9" cy="160.0" r="2.4" fill="#f7c948"/>
+<circle cx="415.7" cy="160.0" r="2.4" fill="#f7c948"/>
+<circle cx="430.5" cy="160.0" r="2.4" fill="#f7c948"/>
+<circle cx="445.3" cy="160.0" r="2.4" fill="#f7c948"/>
+<circle cx="460.2" cy="160.0" r="2.4" fill="#f7c948"/>
+<circle cx="475.0" cy="160.0" r="2.4" fill="#f7c948"/>
+<text x="45.0" y="180" text-anchor="middle" class="m">20.11</text>
+<text x="267.4" y="180" text-anchor="middle" class="m">05.12</text>
+<text x="475.0" y="180" text-anchor="middle" class="m">19.12</text>
+</svg>
