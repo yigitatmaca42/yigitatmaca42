@@ -1,0 +1,24 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="495" height="195" viewBox="0 0 495 195" role="img" aria-label="Katkı Serim">
+<style>
+  .t { font: 600 18px 'Segoe UI', Ubuntu, 'Helvetica Neue', Sans-Serif; fill: #f7c948; }
+  .l { font: 400 14px 'Segoe UI', Ubuntu, 'Helvetica Neue', Sans-Serif; fill: #c9d1d9; }
+  .v { font: 700 14px 'Segoe UI', Ubuntu, 'Helvetica Neue', Sans-Serif; fill: #c9d1d9; }
+  .m { font: 400 12px 'Segoe UI', Ubuntu, 'Helvetica Neue', Sans-Serif; fill: #8b949e; }
+  .big { font: 700 28px 'Segoe UI', Ubuntu, 'Helvetica Neue', Sans-Serif; fill: #c9d1d9; }
+  .bigA { font: 700 28px 'Segoe UI', Ubuntu, 'Helvetica Neue', Sans-Serif; fill: #f7c948; }
+</style>
+<rect x="0.5" y="0.5" rx="6" width="494" height="194" fill="#0d1117" stroke="#30363d"/>
+<text x="25" y="35" class="t">Katkı Serim</text>
+<text x="85" y="114" text-anchor="middle" class="big">540</text>
+<text x="85" y="162" text-anchor="middle" class="l">Toplam Katkı</text>
+<text x="85" y="180" text-anchor="middle" class="m">katkı</text>
+<text x="247" y="114" text-anchor="middle" class="bigA">0</text>
+<text x="247" y="162" text-anchor="middle" class="l">Mevcut Seri</text>
+<text x="247" y="180" text-anchor="middle" class="m">gün</text>
+<text x="409" y="114" text-anchor="middle" class="big">8</text>
+<text x="409" y="162" text-anchor="middle" class="l">En Uzun Seri</text>
+<text x="409" y="180" text-anchor="middle" class="m">gün</text>
+<line x1="166" y1="62" x2="166" y2="182" stroke="#30363d"/>
+<line x1="328" y1="62" x2="328" y2="182" stroke="#30363d"/>
+<circle cx="247" cy="104" r="36" fill="none" stroke="#f7c948" stroke-width="3" opacity="0.35"/>
+</svg>
