@@ -1,0 +1,35 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="495" height="195" viewBox="0 0 495 195" role="img" aria-label="En Çok Kullandığım Diller">
+<style>
+  .t { font: 600 18px 'Segoe UI', Ubuntu, 'Helvetica Neue', Sans-Serif; fill: #f7c948; }
+  .l { font: 400 14px 'Segoe UI', Ubuntu, 'Helvetica Neue', Sans-Serif; fill: #c9d1d9; }
+  .v { font: 700 14px 'Segoe UI', Ubuntu, 'Helvetica Neue', Sans-Serif; fill: #c9d1d9; }
+  .m { font: 400 12px 'Segoe UI', Ubuntu, 'Helvetica Neue', Sans-Serif; fill: #8b949e; }
+  .big { font: 700 28px 'Segoe UI', Ubuntu, 'Helvetica Neue', Sans-Serif; fill: #c9d1d9; }
+  .bigA { font: 700 28px 'Segoe UI', Ubuntu, 'Helvetica Neue', Sans-Serif; fill: #f7c948; }
+</style>
+<rect x="0.5" y="0.5" rx="6" width="494" height="194" fill="#0d1117" stroke="#30363d"/>
+<text x="25" y="35" class="t">En Çok Kullandığım Diller</text>
+<mask id="bar"><rect x="25" y="55" width="445" height="10" rx="5" fill="white"/></mask>
+<g mask="url(#bar)">
+<rect x="25.00" y="55" width="242.03" height="10" fill="#3572A5"/>
+<rect x="266.53" y="55" width="128.51" height="10" fill="#e34c26"/>
+<rect x="394.54" y="55" width="38.31" height="10" fill="#663399"/>
+<rect x="432.35" y="55" width="37.31" height="10" fill="#f1e05a"/>
+<rect x="469.17" y="55" width="1.33" height="10" fill="#012456"/>
+</g>
+<circle cx="30" cy="93" r="5" fill="#3572A5"/>
+<text x="43" y="98" class="l">Python</text>
+<text x="225" y="98" text-anchor="end" class="m">%54.3</text>
+<circle cx="260" cy="93" r="5" fill="#e34c26"/>
+<text x="273" y="98" class="l">HTML</text>
+<text x="455" y="98" text-anchor="end" class="m">%28.8</text>
+<circle cx="30" cy="123" r="5" fill="#663399"/>
+<text x="43" y="128" class="l">CSS</text>
+<text x="225" y="128" text-anchor="end" class="m">%8.5</text>
+<circle cx="260" cy="123" r="5" fill="#f1e05a"/>
+<text x="273" y="128" class="l">JavaScript</text>
+<text x="455" y="128" text-anchor="end" class="m">%8.3</text>
+<circle cx="30" cy="153" r="5" fill="#012456"/>
+<text x="43" y="158" class="l">PowerShell</text>
+<text x="225" y="158" text-anchor="end" class="m">%0.2</text>
+</svg>
